@@ -1,0 +1,19 @@
+{
+ "name": "JibiPro",
+ "short_name": "JibiPro",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#06120e",
+ "theme_color": "#10b981",
+ "lang": "ar",
+ "dir": "rtl",
+ "icons": [
+  {
+   "src": "icon-1024.png",
+   "sizes": "1024x1024",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
